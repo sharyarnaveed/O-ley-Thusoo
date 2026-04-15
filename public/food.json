@@ -1,0 +1,181 @@
+{
+    "categories": [
+      {
+        "name": "Pizza",
+        "items": [
+          { "name": "Tikka Pizza", "price": [700,1200,1650] },
+          { "name": "Fajita", "price": [700,1200,1650] },
+          { "name": "Creamy Melt", "price": [800,1350,1750] },
+          { "name": "BBQ Pizza", "price": [800,1350,1750] },
+          { "name": "Super Supreme", "price": [900,1500,1950] },
+          { "name": "Calzone Pizza", "price": [900,1500,1950] },
+          { "name": "Cheese Pattan", "price": [900,1500,1950] },
+          { "name": "Crown Crust", "price": [1000,1650,2050] },
+          { "name": "Vensu Sizzled", "price": [1000,1650,2050] },
+          { "name": "Peri", "price": [1000,1650,2050] },
+          { "name": "Heavy Dose", "price": [1100,1800,2200] },
+          { "name": "Knock Out", "price": [1100,1800,2200] },
+          { "name": "Malai Boti Pizza", "price": [1150,1850,2250] },
+          { "name": "Behari Kabab Pizza", "price": [1150,1850,2250] },
+          { "name": "Cheesy Kahuna", "price": [1600,2050,2450] }
+        ]
+      },
+      {
+        "name": "Wraps",
+        "items": [
+          { "name": "Dragon Wrap", "price": 750 },
+          { "name": "Ustad E Wrap", "price": 750 },
+          { "name": "Arabic Wrap", "price": 720 },
+          { "name": "Afghani Wrap", "price": 690 },
+          { "name": "Zinger Wrap", "price": 490 }
+        ]
+      },
+      {
+        "name": "Burgers",
+        "items": [
+          { "name": "Zinger", "price": 840 },
+          { "name": "Chicken on Bun", "price": 840 },
+          { "name": "Zinger Cheese", "price": 920 },
+          { "name": "Cheese Bomb", "price": 950 },
+          { "name": "Jalapeno", "price": 950 },
+          { "name": "Grilled Chicken", "price": 980 },
+          { "name": "Nashville", "price": 1050 },
+          { "name": "Beef Burger", "price": 1050 },
+          { "name": "Double Beef Burger", "price": 1350 },
+          { "name": "Arabian Beef", "price": 1450 },
+          { "name": "Beef Zinger", "price": 1400 },
+          { "name": "Loaded Fries Burger", "price": 1500 }
+        ]
+      },
+      {
+        "name": "Wings",
+        "items": [
+          { "name": "Hot Wings (6 pcs)", "price": 500 },
+          { "name": "Spicy Honey Wings (6 pcs)", "price": 650 },
+          { "name": "BBQ Wings (6 pcs)", "price": 650 },
+          { "name": "Chipotle Wings (6 pcs)", "price": 690 },
+          { "name": "Oven Grilled Wings (6 pcs)", "price": 750 }
+        ]
+      },
+      {
+        "name": "Pasta",
+        "items": [
+          { "name": "Aakhri Pasta", "price": 900 },
+          { "name": "Parmesan Pasta", "price": 1150 },
+          { "name": "Peri Arrabiata Pasta", "price": 1050 }
+        ]
+      },
+      {
+        "name": "Sandwiches",
+        "items": [
+          { "name": "BBQ Sandwich", "price": 820 },
+          { "name": "Jalapeno Sandwich", "price": 820 },
+          { "name": "Mushroom Sandwich", "price": 820 },
+          { "name": "Grilled Sandwich", "price": 820 },
+          { "name": "Pizza Stacker", "price": 890 },
+          { "name": "Malai Boti Stacker BBQ", "price": 890 },
+          { "name": "Club Sandwich", "price": 790 }
+        ]
+      },
+      {
+        "name": "Fries",
+        "items": [
+          { "name": "Regular Fries", "price": 250 },
+          { "name": "Masala Fries", "price": 450 },
+          { "name": "Loaded Jalapeno Fries", "price": 850 },
+          { "name": "Loaded Garlic Mayo Fries", "price": 890 },
+          { "name": "Pizza Fries", "price": 1050 }
+        ]
+      },
+      {
+        "name": "Steaks",
+        "items": [
+          { "name": "Mushroom Chicken Steak", "price": 1450 },
+          { "name": "Jalapeno Chicken Steak", "price": 1450 },
+          { "name": "Mexican Chicken Steak", "price": 1450 },
+          { "name": "Tarragon Chicken Steak", "price": 1450 },
+          { "name": "Black Pepper Steak", "price": 1550 },
+          { "name": "Moroccan Steak", "price": 1550 }
+        ]
+      },
+      {
+        "name": "Extras",
+        "items": [
+          { "name": "Dip Sauce", "price": 100 },
+          { "name": "Cheese Sauce Dip", "price": 150 },
+          { "name": "Cheese Slice", "price": 120 },
+          { "name": "Extra Patty", "price": 400 }
+        ]
+      },
+      {
+        "name": "Starters & Soups",
+        "items": [
+          { "name": "Chicken Corn Soup", "price": 350 },
+          { "name": "Hot & Sour Soup", "price": 400 },
+          { "name": "Cream of Mushroom", "price": 600 },
+          { "name": "Fish & Chips", "price": 1200 },
+          { "name": "Crispy Fried Fish with Pasta", "price": 1500 },
+          { "name": "Lemon Butter Fish", "price": 1500 },
+          { "name": "Finger Fish", "price": 900 }
+        ]
+      },
+      {
+        "name": "Side Orders",
+        "items": [
+          { "name": "Chicken Nuggets (6 pcs)", "price": 400 },
+          { "name": "Chicken Strips (6 pcs)", "price": 700 },
+          { "name": "Hot Shots (10 pcs)", "price": 550 },
+          { "name": "Spicy Nuggets", "price": 490 }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "items": [
+          { "name": "Molten Lava", "price": 650 },
+          { "name": "Molten Lava with Ice Cream", "price": 750 },
+          { "name": "Brownie with Ice Cream", "price": 750 }
+        ]
+      },
+      {
+        "name": "BBQ",
+        "items": [
+          { "name": "Chicken Tikka Leg Piece", "price": 450 },
+          { "name": "Chicken Tikka Chest Piece", "price": 490 },
+          { "name": "Malai Tikka Leg Piece", "price": 550 },
+          { "name": "Malai Tikka Chest Piece", "price": 600 },
+          { "name": "Chicken Boti", "price": 1100 },
+          { "name": "Behari Boti", "price": 1300 },
+          { "name": "Chicken Tikka Boti (12pc)", "price": 1300 },
+          { "name": "Malai Boti (12pc)", "price": 1400 },
+          { "name": "Kasturi Boti (12pc)", "price": 1400 },
+          { "name": "Hasmi Boti (12pc)", "price": 1400 },
+          { "name": "Qeema Seekh Boti (12pc)", "price": 1300 },
+          { "name": "Galmi Tikka (16pc)", "price": 1300 },
+          { "name": "Beef Boti (200g)", "price": 710 },
+          { "name": "Mutton Ribs (Half 1000g)", "price": 1500 }
+        ]
+      },
+      {
+        "name": "Chaat",
+        "items": [
+          { "name": "Channa Chaat", "price": 300 },
+          { "name": "Papri Chaat", "price": 450 },
+          { "name": "Dahi Bhallay", "price": 450 },
+          { "name": "Samosa Chaat", "price": 500 },
+          { "name": "Dhel Puri", "price": 450 },
+          { "name": "Spicy Chaat", "price": 350 },
+          { "name": "Lahori Dahi Bhallay", "price": 480 },
+          { "name": "Dannu Samosa Chaat", "price": 480 }
+        ]
+      },
+      {
+        "name": "Gol Gapay",
+        "items": [
+          { "name": "Pani Puri (6 pcs)", "price": 200 },
+          { "name": "Dahi Puri (6 pcs)", "price": 340 },
+          { "name": "Gujrati Puri (6 pcs)", "price": 390 },
+          { "name": "Chaat Platter", "price": 1200 }
+        ]
+      }
+    ]
+  }
